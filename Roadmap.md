@@ -10,4 +10,6 @@
 <br>
 ## Later Releases <br>
 Built-In Functions for Collating and comparing data between donators, users, etc. <br>
+Easy Overlays Configuration. <br>
+Expanded Teams Functionality. <br>
 
